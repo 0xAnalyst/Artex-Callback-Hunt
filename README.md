@@ -1,6 +1,8 @@
-# ARTEX-Hunt
+# ARTEX Callback Hunt
 
-Domains, blocklists and hunting queries for callback and infrastructure hosts linked to **ARTEX**, the open-source agentic attack framework, and to campaigns that used it.
+Find and block the callback, webhook, tunnel and C2 domains linked to **ARTEX**, the open-source agentic attack framework, and to campaigns that used it.
+
+This repo covers domains only. It does not include IP addresses, user agents, file hashes or web shell indicators.
 
 Last reviewed: 31 December 2026 · 38 indicators
 
